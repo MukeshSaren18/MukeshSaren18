@@ -106,15 +106,6 @@ I hold **5 active certifications** across Microsoft Fabric, Azure, and Databrick
 
 ---
 
-## GitHub stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=MukeshSaren18&show_icons=true&hide_border=true&theme=default&count_private=true" alt="Mukesh's GitHub stats" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MukeshSaren18&layout=compact&hide_border=true&theme=default" alt="Top languages" height="165"/>
-</p>
-
----
-
 ## Currently working on
 
 - 📚 MSc AI modules at National College of Ireland — graduating December 2026
