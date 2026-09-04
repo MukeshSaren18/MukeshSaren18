@@ -19,7 +19,7 @@ I'm an Azure Data Engineer with 3 years of production experience at TCS, where I
 
 I'm currently on an education sabbatical completing an **MSc in Artificial Intelligence** at National College of Ireland (graduating December 2026), which means my repos at the moment are a mix of production-grade data engineering projects and applied AI/ML work.
 
-I hold **5 active certifications** across Microsoft Fabric, Azure, and Databricks — including the Databricks Data Engineer Professional and GenAI Engineer credentials.
+I hold **6 active certifications** across Microsoft Fabric, Azure, and Databricks — including the Databricks Data Engineer Professional and GenAI Engineer credentials.
 
 **Eligible for Critical Skills Employment Permit from January 2027.**
 
@@ -29,11 +29,12 @@ I hold **5 active certifications** across Microsoft Fabric, Azure, and Databrick
 
 | Certification | Issuer | Valid |
 |---|---|---|
-| Fabric Data Engineer Associate (DP-700) | Microsoft | 2026 – 2027 |
-| Azure Data Engineer Associate (DP-203) | Microsoft | 2025 |
-| Generative AI Engineer Associate | Databricks | 2026 – 2028 |
 | Data Engineer Professional | Databricks | 2025 – 2027 |
 | Data Engineer Associate | Databricks | 2025 – 2027 |
+| Generative AI Engineer Associate | Databricks | 2026 – 2028 |
+| Fabric Data Engineer Associate (DP-700) | Microsoft | 2026 – 2027 |
+| Azure Data Engineer Associate (DP-203) | Microsoft | 2025 |
+| Machine Learning Operations Engineer Associate (AI-300) | Microsoft | 2026 – 2027 |
 
 ---
 
