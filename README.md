@@ -26,6 +26,72 @@ I am completing an **MSc in Artificial Intelligence** at **National College of I
 
 ---
 
+## Tech stack
+
+**Cloud & Data Platforms**
+
+![Azure Data Factory](https://img.shields.io/badge/Azure%20Data%20Factory-0078D4?style=flat&logo=microsoftazure&logoColor=white)
+![Azure Databricks](https://img.shields.io/badge/Azure%20Databricks-FF3621?style=flat&logo=databricks&logoColor=white)
+![Microsoft Fabric](https://img.shields.io/badge/Microsoft%20Fabric-742774?style=flat&logo=microsoft&logoColor=white)
+![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=flat&logo=snowflake&logoColor=white)
+![ADLS Gen2](https://img.shields.io/badge/ADLS%20Gen2-0078D4?style=flat&logo=microsoftazure&logoColor=white)
+![Azure Synapse](https://img.shields.io/badge/Synapse%20Analytics-0078D4?style=flat&logo=microsoftazure&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonaws&logoColor=white)
+
+**Lakehouse, Transformation & Orchestration**
+
+![Delta Lake](https://img.shields.io/badge/Delta%20Lake-003366?style=flat&logo=databricks&logoColor=white)
+![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=flat&logo=apachespark&logoColor=white)
+![dbt](https://img.shields.io/badge/dbt-FF694B?style=flat&logo=dbt&logoColor=white)
+![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-231F20?style=flat&logo=apachekafka&logoColor=white)
+![Apache Airflow](https://img.shields.io/badge/Apache%20Airflow-017CEE?style=flat&logo=apacheairflow&logoColor=white)
+![Dagster](https://img.shields.io/badge/Dagster-4F43DD?style=flat&logo=dagster&logoColor=white)
+![Unity Catalog](https://img.shields.io/badge/Unity%20Catalog-FF3621?style=flat&logo=databricks&logoColor=white)
+![Microsoft Purview](https://img.shields.io/badge/Microsoft%20Purview-0078D4?style=flat&logo=microsoftazure&logoColor=white)
+
+**Languages & APIs**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
+![Scala](https://img.shields.io/badge/Scala-DC322F?style=flat&logo=scala&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
+
+**AI, GenAI & MLOps**
+
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat)
+![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=flat&logo=huggingface&logoColor=black)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
+![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=flat&logo=mlflow&logoColor=white)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6F00?style=flat)
+
+**DevOps, IaC & Security**
+
+![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat&logo=terraform&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
+![Azure DevOps](https://img.shields.io/badge/Azure%20DevOps-0078D4?style=flat&logo=azuredevops&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+
+---
+
+## Certifications (9 Verified)
+
+| Certification | Issuer | Valid | Credential |
+|---|---|---|---|
+| Databricks Certified Data Engineer Professional | Databricks | Dec 2025 – Dec 2027 | [Verify](https://credentials.databricks.com/c6d55202-a606-43a6-bb37-ed67cd7553d2#acc.pzC9nmUf) |
+| Databricks Certified Machine Learning Professional | Databricks | Nov 2026 – Nov 2028 | [Verify](https://credentials.databricks.com/e89de2ac-6878-4c65-9c37-8536c20c9f3b#acc.L85Ui9mB) |
+| Databricks Certified Machine Learning Engineer Associate | Databricks | Nov 2026 – Nov 2028 | [Verify](https://credentials.databricks.com/fb898e25-fe3e-45dc-8e89-ad56b07caf31#acc.8kKYXn26) |
+| Databricks Certified Generative AI Engineer Associate | Databricks | Feb 2026 – Feb 2028 | [Verify](https://credentials.databricks.com/d1986e94-6e5b-46d0-b928-19a53916bc2e#acc.TWGDUKuR) |
+| Databricks Certified Data Engineer Associate | Databricks | Sep 2025 – Sep 2027 | [Verify](https://credentials.databricks.com/4f46fef8-6581-47b1-b8fe-de07f31e4d98#acc.XsMgcSmk) |
+| Microsoft Certified: Fabric Data Engineer Associate (DP-700) | Microsoft | May 2026 – May 2027 | [Verify](https://learn.microsoft.com/en-us/users/mukeshsarenr-5774/credentials/535f7dcba23eec02) |
+| Microsoft Certified: MLOps Engineer Associate | Microsoft | Jul 2026 – Jul 2027 | [Verify](https://learn.microsoft.com/en-us/users/mukeshsarenr-5774/credentials/391da269286e49fb) |
+| Microsoft Certified: SQL AI Developer Associate | Microsoft | Dec 2026 – Dec 2027 | [Verify](https://learn.microsoft.com/en-us/users/mukeshsarenr-5774/credentials/389898708a52531d) |
+| Microsoft Certified: Azure Data Engineer Associate (DP-203) | Microsoft | Dec 2024 – Dec 2025 | [Verify](https://learn.microsoft.com/en-us/users/mukeshsarenr-5774/credentials/ef5f0372499a19db) |
+
+---
+
 ## Featured projects
 
 ### Data Platform & Cloud Engineering
@@ -78,72 +144,6 @@ I am completing an **MSc in Artificial Intelligence** at **National College of I
 > Two applied data-engineering NLP workflows: semantic schema matching for Hadoop/Hive to Azure Databricks migrations using 384-dim `all-MiniLM-L6-v2` embeddings, and fine-tuned `DistilBERT` for automated pipeline log classification (`normal`, `warning`, `error`, `anomaly`) with MLflow tracking and Databricks Model Serving.
 
 `HuggingFace` `DistilBERT` `Sentence Transformers` `PyTorch` `MLflow` `Databricks Model Serving`
-
----
-
-## Certifications (9 Verified)
-
-| Certification | Issuer | Valid | Credential |
-|---|---|---|---|
-| Databricks Certified Data Engineer Professional | Databricks | Dec 2025 – Dec 2027 | [Verify](https://credentials.databricks.com/c6d55202-a606-43a6-bb37-ed67cd7553d2#acc.pzC9nmUf) |
-| Databricks Certified Machine Learning Professional | Databricks | Nov 2026 – Nov 2028 | [Verify](https://credentials.databricks.com/e89de2ac-6878-4c65-9c37-8536c20c9f3b#acc.L85Ui9mB) |
-| Databricks Certified Machine Learning Engineer Associate | Databricks | Nov 2026 – Nov 2028 | [Verify](https://credentials.databricks.com/fb898e25-fe3e-45dc-8e89-ad56b07caf31#acc.8kKYXn26) |
-| Databricks Certified Generative AI Engineer Associate | Databricks | Feb 2026 – Feb 2028 | [Verify](https://credentials.databricks.com/d1986e94-6e5b-46d0-b928-19a53916bc2e#acc.TWGDUKuR) |
-| Databricks Certified Data Engineer Associate | Databricks | Sep 2025 – Sep 2027 | [Verify](https://credentials.databricks.com/4f46fef8-6581-47b1-b8fe-de07f31e4d98#acc.XsMgcSmk) |
-| Microsoft Certified: Fabric Data Engineer Associate (DP-700) | Microsoft | May 2026 – May 2027 | [Verify](https://learn.microsoft.com/en-us/users/mukeshsarenr-5774/credentials/535f7dcba23eec02) |
-| Microsoft Certified: MLOps Engineer Associate | Microsoft | Jul 2026 – Jul 2027 | [Verify](https://learn.microsoft.com/en-us/users/mukeshsarenr-5774/credentials/391da269286e49fb) |
-| Microsoft Certified: SQL AI Developer Associate | Microsoft | Dec 2026 – Dec 2027 | [Verify](https://learn.microsoft.com/en-us/users/mukeshsarenr-5774/credentials/389898708a52531d) |
-| Microsoft Certified: Azure Data Engineer Associate (DP-203) | Microsoft | Dec 2024 – Dec 2025 | [Verify](https://learn.microsoft.com/en-us/users/mukeshsarenr-5774/credentials/ef5f0372499a19db) |
-
----
-
-## Tech stack
-
-**Cloud & Data Platforms**
-
-![Azure Data Factory](https://img.shields.io/badge/Azure%20Data%20Factory-0078D4?style=flat&logo=microsoftazure&logoColor=white)
-![Azure Databricks](https://img.shields.io/badge/Azure%20Databricks-FF3621?style=flat&logo=databricks&logoColor=white)
-![Microsoft Fabric](https://img.shields.io/badge/Microsoft%20Fabric-742774?style=flat&logo=microsoft&logoColor=white)
-![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=flat&logo=snowflake&logoColor=white)
-![ADLS Gen2](https://img.shields.io/badge/ADLS%20Gen2-0078D4?style=flat&logo=microsoftazure&logoColor=white)
-![Azure Synapse](https://img.shields.io/badge/Synapse%20Analytics-0078D4?style=flat&logo=microsoftazure&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonaws&logoColor=white)
-
-**Lakehouse, Transformation & Orchestration**
-
-![Delta Lake](https://img.shields.io/badge/Delta%20Lake-003366?style=flat&logo=databricks&logoColor=white)
-![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=flat&logo=apachespark&logoColor=white)
-![dbt](https://img.shields.io/badge/dbt-FF694B?style=flat&logo=dbt&logoColor=white)
-![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-231F20?style=flat&logo=apachekafka&logoColor=white)
-![Apache Airflow](https://img.shields.io/badge/Apache%20Airflow-017CEE?style=flat&logo=apacheairflow&logoColor=white)
-![Dagster](https://img.shields.io/badge/Dagster-4F43DD?style=flat&logo=dagster&logoColor=white)
-![Unity Catalog](https://img.shields.io/badge/Unity%20Catalog-FF3621?style=flat&logo=databricks&logoColor=white)
-![Microsoft Purview](https://img.shields.io/badge/Microsoft%20Purview-0078D4?style=flat&logo=microsoftazure&logoColor=white)
-
-**Languages & APIs**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
-![Scala](https://img.shields.io/badge/Scala-DC322F?style=flat&logo=scala&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
-
-**AI, GenAI & MLOps**
-
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat)
-![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=flat&logo=huggingface&logoColor=black)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
-![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=flat&logo=mlflow&logoColor=white)
-![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6F00?style=flat)
-
-**DevOps, IaC & Security**
-
-![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat&logo=terraform&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
-![Azure DevOps](https://img.shields.io/badge/Azure%20DevOps-0078D4?style=flat&logo=azuredevops&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 
 ---
 
